@@ -1,0 +1,31 @@
+sinta/
+├── config/
+│   └── database.php
+├── includes/
+│   ├── header.php
+│   ├── sidebar.php
+│   └── footer.php
+├── auth/
+│   ├── login.php
+│   ├── proses_login.php
+│   └── logout.php
+├── mahasiswa/
+│   ├── index.php
+│   ├── create.php
+│   ├── edit.php
+│   └── delete.php
+├── dosen/
+│   ├── index.php
+│   ├── create.php
+│   ├── edit.php
+│   └── delete.php
+├── tugas_akhir/
+│   ├── index.php
+│   ├── create.php
+│   ├── edit.php
+│   └── delete.php
+├── uploads/
+│   ├── mahasiswa/
+│   └── dosen/
+├── index.php
+└── database.sql
